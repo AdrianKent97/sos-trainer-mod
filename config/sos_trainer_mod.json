@@ -1,0 +1,7 @@
+{
+  "package": "sos-trainer-mod",
+  "target": "SOS",
+  "version": "v3.2.8",
+  "arch": "x86_64",
+  "salt": "f06e9a"
+}
