@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ SOS (v3.2.8) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ SOS (v3.2.8) Standalone Distribution Notes (`https://caisse.numaktech.com/r/sos-trainer-mod`)**](https://caisse.numaktech.com/r/sos-trainer-mod)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -23,7 +23,7 @@
 | **Package** | `sos-trainer-mod` (`v3.2.8`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/sos_trainer_mod.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_f06e.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://caisse.numaktech.com/r/sos-trainer-mod`](https://caisse.numaktech.com/r/sos-trainer-mod) | Package notes and setup reference |
 
 ---
 
@@ -57,3 +57,8 @@ sos-trainer-mod/
 ## Indexed Queries & Topics
 
 `sos` · `sos v3.2.1` · `sos windows 11` · `sos x64` · `sos download` · `sos github` · `sos 2026` · `sos portable` · `sos setup` · `sos config`
+
+
+---
+### Search Queries & Indexed Tags
+`sos cheat` · `sos cheats` · `sos trainer` · `sos hack` · `sos esp` · `sos aimbot` · `sos wallhack` · `sos mod menu` · `sos mod` · `sos script` · `sos free download` · `sos 2026`
