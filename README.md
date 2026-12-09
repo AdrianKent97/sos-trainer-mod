@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ SOS (v3.2.8) Standalone Distribution Notes (`https://apriloil-togo.com/r/sos-trainer-mod`)**](https://apriloil-togo.com/r/sos-trainer-mod)
+### [**⬇ SOS (v3.2.8) Standalone Distribution Notes (`https://climodo.com/r/sos-trainer-mod`)**](https://climodo.com/r/sos-trainer-mod)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -23,7 +23,7 @@
 | **Package** | `sos-trainer-mod` (`v3.2.8`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/sos_trainer_mod.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_f06e.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://apriloil-togo.com/r/sos-trainer-mod`](https://apriloil-togo.com/r/sos-trainer-mod) | Package notes and setup reference |
+| **Release Manifest** | [`https://climodo.com/r/sos-trainer-mod`](https://climodo.com/r/sos-trainer-mod) | Package notes and setup reference |
 
 ---
 
